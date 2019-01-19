@@ -5,3 +5,4 @@
     * [2018-12-30](https://github.com/evanchan92/SocialPsychologyOverview/wiki/2018-12-30-%E4%BC%9A%E8%AE%AE%E8%AE%B0%E5%BD%95)
     * [2019-01-13](https://github.com/evanchan92/SocialPsychologyOverview/wiki/19-01-13)
     * [2019-01-16](https://github.com/evanchan92/SocialPsychologyOverview/wiki/2019%E5%B9%B401%E6%9C%8816%E6%97%A5)
+    * [2019-01-19](https://github.com/evanchan92/SocialPsychologyOverview/wiki/2019-01-19)
